@@ -1,0 +1,10 @@
+{
+  "name": "jazzy (linux)",
+  "dockerComposeFile": ["../compose.yaml", "../compose.linux.yaml"],
+  "service": "dev",
+  "workspaceFolder": "/ball_tracker_v001",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080]
+}

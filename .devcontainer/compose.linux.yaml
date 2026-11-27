@@ -1,0 +1,15 @@
+services:
+  dev:
+    environment:
+      DISPLAY: ${DISPLAY}
+      QT_X11_NO_MITSHM: "1"
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - /dev:/dev
+    device_cgroup_rules:
+      - 'c 81:* rmw'    # camera
+      - 'c 189:* rmw'   # USB
+      - 'c 166:* rmw'   # serial (Arduino)
+      - 'c 188:* rmw'   # serial (USB adapters)
+      - 'c 226:* rmw'   # GPU
+    group_add: [video, dialout]
