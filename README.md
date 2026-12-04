@@ -8,6 +8,10 @@ Click reopen in container
 SELECT CONTAINER MATCHING UR OPERATING SYSTEM!
 When container will run, use vscode embeded terminal to operate ros2
 
+After u launched cointainer, build the project and source termanal with commands below:
+colcon build --symlink-install
+source /install/setup.bash
+
 Good luck
 
 
