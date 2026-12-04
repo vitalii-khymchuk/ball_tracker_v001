@@ -1,0 +1,3 @@
+float32 custom_number
+bool custom_bool
+string custom_string

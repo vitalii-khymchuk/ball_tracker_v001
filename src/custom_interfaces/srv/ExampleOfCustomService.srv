@@ -1,0 +1,4 @@
+float32 custom_request_field1
+float32 custom_request_field2
+---
+float32 custom_responce_field
