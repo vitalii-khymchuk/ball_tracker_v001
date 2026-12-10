@@ -32,6 +32,7 @@ RUN rosdep update
 
 # Source the ROS setup file
 RUN echo "source /opt/ros/${ROS_DISTRO}/setup.bash" >> ~/.bashrc
+RUN echo '[ -f /ball_tracker_v001/install/setup.bash ] && source /ball_tracker_v001/install/setup.bash' >> ~/.bashrc
 
 ################################
 ## ADD ANY CUSTOM SETUP BELOW ##
