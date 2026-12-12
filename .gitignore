@@ -225,4 +225,11 @@ __marimo__/
 
 devcontainer-lock.json
 install/
-build/
+build/log/
+COLCON_IGNORE
+AMENT_IGNORE
+CMakeFiles/
+CMakeCache.txt
+.pio/
+log/
+.vscode/
