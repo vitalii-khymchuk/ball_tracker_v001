@@ -1,6 +1,8 @@
 from setuptools import find_packages, setup
 
+
 package_name = 'gimbal_pkg'
+
 
 setup(
     name=package_name,
@@ -24,6 +26,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'gimbal_node = gimbal_pkg.gimbal:main',
         ],
     },
 )
